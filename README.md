@@ -1,20 +1,16 @@
-# Lucas Huerta C.
+Lucas Huerta C.
 
-### Ingeniero en Conectividad y Redes | Cloud, Infraestructura y Ciberseguridad
+Ingeniero en Conectividad y Redes | Ciberseguridad
 
 Portafolio de laboratorios prácticos, proyectos de infraestructura y evidencia de investigación en ciberseguridad.
 
-## Sobre mí
-
-- Práctica en ciberseguridad ofensiva y defensiva.
-
-## Certificaciones
+**Certificaciones**
 
 **Redes y Seguridad**
 CCNA · CCNP (Enrutamiento Avanzado) · CyberOps Associate · Ethical Hacker · Cisco Support Technician (Ciberseguridad) · CEHPC y CAPC (CertiProf) 
 
 **Cloud**
-Azure Fundamentals · AWS Academy Cloud Foundations 
+Azure Fundamentals 
 
 ## Contacto
 
