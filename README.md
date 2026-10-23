@@ -1,17 +1,32 @@
-Lucas Huerta C.
+## Lucas Huerta Cordero
 
-Ingeniero en Conectividad y Redes | Ciberseguridad
+Estudiante de Ingeniería en Conectividad y Redes (Duoc UC) · Técnico en Administración de Redes y Telecomunicaciones  
+Seguridad de la Información y GRC · Melipilla, Chile
 
-Portafolio de laboratorios prácticos, proyectos de infraestructura y evidencia de investigación en ciberseguridad.
+Experiencia en gobierno, riesgo y cumplimiento de ciberseguridad en un Operador de Importancia Vital, con base técnica en redes e infraestructura.
+
+**Áreas de trabajo**
+
+- GRC y cumplimiento: ISO/IEC 27001:2022, Ley N° 21.663, Ley N° 21.719, NIST CSF 2.0
+- Riesgo de proveedores, respuesta a incidentes, continuidad (BCP/DRP)
+- Redes y seguridad: Cisco, segmentación, alta disponibilidad, Wazuh, pfSense, Azure
+
+**Proyectos destacados**
+
+- [Muni-Melipilla-Genesis](https://github.com/LucasHuerta/Muni-Melipilla-Genesis): propuesta de renovación de red para un municipio, con alta disponibilidad, monitoreo y cumplimiento de la Ley N° 21.663.
 
 **Certificaciones**
 
-**Redes y Seguridad**
-CCNA · CCNP (Enrutamiento Avanzado) · CyberOps Associate · Ethical Hacker · Cisco Support Technician (Ciberseguridad) · CEHPC y CAPC (CertiProf) 
+- Cisco Certified Support Technician – Cybersecurity (CCST)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Lead Cybersecurity Professional Certification (LCSPC) · CertiProf
+- Ethical Hacking Professional Certification (CEHPC) · CertiProf
+- CAPC · CertiProf
 
-**Cloud**
-Azure Fundamentals 
+**Formación Cisco Networking Academy**
 
-## Contacto
+CCNA · CCNP Enterprise: Advanced Routing · CyberOps Associate · Ethical Hacker
+
+**Contacto**
 
 [LinkedIn](https://www.linkedin.com/in/lucas-huerta-cordero/)
